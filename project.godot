@@ -11,11 +11,22 @@ config_version=5
 [application]
 
 config/name="NextEpisode"
+config/version="0.1.0"
+run/main_scene="res://escenas/principal.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+Datos="*res://servicios/datos.gd"
+Red="*res://servicios/red.gd"
+UI="*res://servicios/ui.gd"
+
 [display]
 
+window/size/viewport_width=390
+window/size/viewport_height=800
+window/handheld/orientation=1
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
@@ -28,3 +39,7 @@ window/stretch/aspect="expand"
 rendering_device/driver.windows="d3d12"
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+
+[input_devices]
+
+pointing/emulate_mouse_from_touch=true
